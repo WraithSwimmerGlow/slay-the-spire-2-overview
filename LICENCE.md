@@ -4,7 +4,7 @@ Slay the Spire 2 overview, 2026. This page covers Deck Planner, Relic List, Poti
 
 `slay-the-spire-2` `slay-the-spire` `rpg` `gaming` `open-world` `windows` `linux` `macos` `guide` `notes` `presets` `games` `pc-gaming` `software` `settings` `pc` `game` `video-games` `wiki` `reference`
 
-<p align="center"><a href="https://github.com/harrisopy145@gmail.com/slay-the-spire-2-overview/releases/latest"><img alt="Get the notes — click Releases" height="120" src="https://img.shields.io/badge/DOWNLOAD-7851ff?style=for-the-badge&logo=book&logoColor=white&labelColor=2a1848"></a><br>Click [Releases](https://github.com/harrisopy145@gmail.com/slay-the-spire-2-overview/releases/latest) to download the latest pack.
+<p align="center"><a href="https://github.com/WraithSwimmerGlow/slay-the-spire-2-overview/releases/latest"><img alt="Get the notes — click Releases" height="120" src="https://img.shields.io/badge/DOWNLOAD-7851ff?style=for-the-badge&logo=book&logoColor=white&labelColor=2a1848"></a><br>Click [Releases](https://github.com/WraithSwimmerGlow/slay-the-spire-2-overview/releases/latest) to download the latest pack.
 </p>
 
 ![Slay the Spire 2 preview](preview.png)
