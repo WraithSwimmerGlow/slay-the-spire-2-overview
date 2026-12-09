@@ -1,0 +1,7 @@
+# 7tmk-215358
+__pycache__/
+dist/
+*.tsbuildinfo
+.venv/
+.bundle/
+# fx8h-f98c
