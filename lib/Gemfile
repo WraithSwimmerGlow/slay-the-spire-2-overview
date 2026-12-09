@@ -1,0 +1,5 @@
+# slay-the-spire-2-overview gems (build 7tmk-215358)
+source "https://rubygems.org"
+
+gem "minitest"
+# y73k-40e9
